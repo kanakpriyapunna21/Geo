@@ -1,0 +1,8 @@
+{
+  "name": "Nudge",
+  "description": "Voice reminders that find you. Location based reminder app with geofencing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
